@@ -1,0 +1,10 @@
+32aa7271a6bdfedc3330119b3825daddd0aa4b5c936f84ad74eabb932a200a5e  Tk-804.036.tar.gz
+999f78e01e4a6a11742bf1631df5bee78ca752231c10947fa37e1f9470eabd18  perl-Tk-Avoid-using-incompatible-pointer-type-for-old_warn.patch
+976539a627c154a8d9c91ac4b937733b8376200045974456e9c0e2e93c946e0d  perl-Tk-Fix-STRLEN-vs-int-pointer-confusion-in-Tcl_GetByteAr.patch
+cd5e6f83bd2e7ba37cc7312443bbd984033cb4f3fe82a4f9245e2459bcb6a299  perl-Tk-Fix-build-with-clang-16.patch
+f6f130e323cc83ee7f66041fb097afe13ed73489e9344c50533e810bb3e78479  perl-Tk-Fix-incompatible-pointer-type-in-function-GetTextIndex.patch
+46e002c55181afcb084127b32c927d2c37845625f7c5197ae7ef2466c77e95f7  perl-Tk-c99.patch
+8972a1558832002de8fd18fa7b49b0703b29b1f896c485b3a5cc64e8bfc7e979  perl-Tk-debian.patch.gz
+00073d893bf240bf6936d3ddb0b319cc7f2679462a8eeb03ebd856122c1d8242  perl-Tk-pregcomp2.c-Avoid-using-incompatible-pointer-type.patch
+6b78895b3154727a888642d832fe4ca02cf9806bcf8a2c8ec1ee65a9ad09f559  perl-Tk-seg.patch
+e39ffdc5e5dc96bcd282070670ab53d0cfefa56f1b0b3fc7cd9f470e8ce6f1dd  perl-Tk-widget.patch

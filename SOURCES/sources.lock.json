@@ -1,0 +1,150 @@
+{
+  "counts": {
+    "patches": 9,
+    "sources": 1,
+    "total": 10
+  },
+  "items": [
+    {
+      "dst_name": "Tk-804.036.tar.gz",
+      "gost12": "c6ca7a219168a9879e951687bb3a864e1f49b2d08e17643b6b9744be5c46744d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Tk-804.036.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/S/SR/SREZIC/Tk-804.036.tar.gz",
+      "sha256": "32aa7271a6bdfedc3330119b3825daddd0aa4b5c936f84ad74eabb932a200a5e",
+      "size": 7024993,
+      "token": "https://cpan.metacpan.org/authors/id/S/SR/SREZIC/Tk-804.036.tar.gz",
+      "wanted": "Tk-804.036.tar.gz"
+    },
+    {
+      "dst_name": "perl-Tk-widget.patch",
+      "gost12": "78af105ad14e417cf7957c917ce960892179de27dec1cc1bf0242e7335eccf72",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "perl-Tk-widget.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-widget.patch",
+      "sha256": "e39ffdc5e5dc96bcd282070670ab53d0cfefa56f1b0b3fc7cd9f470e8ce6f1dd",
+      "size": 864,
+      "token": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-widget.patch",
+      "wanted": "perl-Tk-widget.patch"
+    },
+    {
+      "dst_name": "perl-Tk-debian.patch.gz",
+      "gost12": "4ad55115a95ceb0ee419bfda427ac1206b8c829d312d8632fb6bb363cbc640b3",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "perl-Tk-debian.patch.gz",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-debian.patch.gz",
+      "sha256": "8972a1558832002de8fd18fa7b49b0703b29b1f896c485b3a5cc64e8bfc7e979",
+      "size": 790,
+      "token": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-debian.patch.gz",
+      "wanted": "perl-Tk-debian.patch.gz"
+    },
+    {
+      "dst_name": "perl-Tk-seg.patch",
+      "gost12": "7b35bd0609b7aef68fc5ee2035955118bc002108a7aa7cd627f12bd75af7d62d",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "perl-Tk-seg.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-seg.patch",
+      "sha256": "6b78895b3154727a888642d832fe4ca02cf9806bcf8a2c8ec1ee65a9ad09f559",
+      "size": 1149,
+      "token": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-seg.patch",
+      "wanted": "perl-Tk-seg.patch"
+    },
+    {
+      "dst_name": "perl-Tk-c99.patch",
+      "gost12": "5880f82c644eb4e95f27d5df1a89a1e90d9edbbab215d91bd64314d022046f81",
+      "index": 3,
+      "kind": "Patch",
+      "pool_path": "perl-Tk-c99.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-c99.patch",
+      "sha256": "46e002c55181afcb084127b32c927d2c37845625f7c5197ae7ef2466c77e95f7",
+      "size": 2612,
+      "token": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-c99.patch",
+      "wanted": "perl-Tk-c99.patch"
+    },
+    {
+      "dst_name": "perl-Tk-Fix-STRLEN-vs-int-pointer-confusion-in-Tcl_GetByteAr.patch",
+      "gost12": "5c59d81b5e55fb158d1b12c1a212d5d690a9178268922c938927bbc029b038bc",
+      "index": 4,
+      "kind": "Patch",
+      "pool_path": "perl-Tk-Fix-STRLEN-vs-int-pointer-confusion-in-Tcl_GetByteAr.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-Fix-STRLEN-vs-int-pointer-confusion-in-Tcl_GetByteAr.patch",
+      "sha256": "976539a627c154a8d9c91ac4b937733b8376200045974456e9c0e2e93c946e0d",
+      "size": 1474,
+      "token": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-Fix-STRLEN-vs-int-pointer-confusion-in-Tcl_GetByteAr.patch",
+      "wanted": "perl-Tk-Fix-STRLEN-vs-int-pointer-confusion-in-Tcl_GetByteAr.patch"
+    },
+    {
+      "dst_name": "perl-Tk-Fix-build-with-clang-16.patch",
+      "gost12": "720224657f3e3b80779057555fd6771e2ba5d0f35cfd17bfd2ff231d4601a312",
+      "index": 5,
+      "kind": "Patch",
+      "pool_path": "perl-Tk-Fix-build-with-clang-16.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-Fix-build-with-clang-16.patch",
+      "sha256": "cd5e6f83bd2e7ba37cc7312443bbd984033cb4f3fe82a4f9245e2459bcb6a299",
+      "size": 555,
+      "token": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-Fix-build-with-clang-16.patch",
+      "wanted": "perl-Tk-Fix-build-with-clang-16.patch"
+    },
+    {
+      "dst_name": "perl-Tk-pregcomp2.c-Avoid-using-incompatible-pointer-type.patch",
+      "gost12": "6318cb4fb1071671f015752728efb54958abef879dbed57f9280b95b977e30b6",
+      "index": 6,
+      "kind": "Patch",
+      "pool_path": "perl-Tk-pregcomp2.c-Avoid-using-incompatible-pointer-type.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-pregcomp2.c-Avoid-using-incompatible-pointer-type.patch",
+      "sha256": "00073d893bf240bf6936d3ddb0b319cc7f2679462a8eeb03ebd856122c1d8242",
+      "size": 651,
+      "token": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-pregcomp2.c-Avoid-using-incompatible-pointer-type.patch",
+      "wanted": "perl-Tk-pregcomp2.c-Avoid-using-incompatible-pointer-type.patch"
+    },
+    {
+      "dst_name": "perl-Tk-Avoid-using-incompatible-pointer-type-for-old_warn.patch",
+      "gost12": "ef5662bcf118fa6035b34621130e62828382c1df1c03f9d70aed8f47155d87ef",
+      "index": 7,
+      "kind": "Patch",
+      "pool_path": "perl-Tk-Avoid-using-incompatible-pointer-type-for-old_warn.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-Avoid-using-incompatible-pointer-type-for-old_warn.patch",
+      "sha256": "999f78e01e4a6a11742bf1631df5bee78ca752231c10947fa37e1f9470eabd18",
+      "size": 1328,
+      "token": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-Avoid-using-incompatible-pointer-type-for-old_warn.patch",
+      "wanted": "perl-Tk-Avoid-using-incompatible-pointer-type-for-old_warn.patch"
+    },
+    {
+      "dst_name": "perl-Tk-Fix-incompatible-pointer-type-in-function-GetTextIndex.patch",
+      "gost12": "b4d82d02086adea636c58d6a159fce6d296f408956bde0ef9ff6726d4ff400ee",
+      "index": 8,
+      "kind": "Patch",
+      "pool_path": "perl-Tk-Fix-incompatible-pointer-type-in-function-GetTextIndex.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-Fix-incompatible-pointer-type-in-function-GetTextIndex.patch",
+      "sha256": "f6f130e323cc83ee7f66041fb097afe13ed73489e9344c50533e810bb3e78479",
+      "size": 547,
+      "token": "https://src.fedoraproject.org/rpms/perl-Tk/raw/rawhide/f/perl-Tk-Fix-incompatible-pointer-type-in-function-GetTextIndex.patch",
+      "wanted": "perl-Tk-Fix-incompatible-pointer-type-in-function-GetTextIndex.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Tk",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "804.036-1",
+    "name": "perl-Tk",
+    "release": "1",
+    "version": "804.036"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Tk.spec",
+    "gost12": "40620764ad1e1d24330d165a90e817b2a394f742e202c1eff8de32ccd52344c7",
+    "preprocessed_sha256": "d3b74517d6a0a15005a7ad4eb1d344470f3aa64ddddbdf0e1719599339d77b86",
+    "sha256": "9e68d38a9c952e395f3eaee927d572f79cf405d8f0520a417100149ce183eb8d"
+  }
+}
